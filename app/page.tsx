@@ -107,6 +107,7 @@ export default function Home() {
             <label htmlFor="name">Full name</label>
             <input
               id="name"
+              name="name"
               autoComplete="name"
               required
               value={name}
@@ -119,6 +120,7 @@ export default function Home() {
             <label htmlFor="email">Email</label>
             <input
               id="email"
+              name="email"
               type="email"
               autoComplete="email"
               required
@@ -134,6 +136,7 @@ export default function Home() {
                 <label htmlFor="check-in">Check-in</label>
                 <input
                   id="check-in"
+                  name="check-in"
                   type="date"
                   min={today}
                   required
@@ -150,6 +153,7 @@ export default function Home() {
                 <label htmlFor="check-out">Check-out</label>
                 <input
                   id="check-out"
+                  name="check-out"
                   type="date"
                   min={checkIn || today}
                   required
@@ -164,6 +168,7 @@ export default function Home() {
             <label htmlFor="guests">Guests</label>
             <select
               id="guests"
+              name="guests"
               value={guests}
               onChange={(event) => setGuests(event.target.value)}
             >
@@ -175,6 +180,7 @@ export default function Home() {
             <label htmlFor="message">Message (optional)</label>
             <textarea
               id="message"
+              name="message"
               placeholder="Arrival time, special requests…"
               value={message}
               onChange={(event) => setMessage(event.target.value)}
@@ -211,7 +217,6 @@ export default function Home() {
         data-key="pk_live_eb18c1ce7b4226d83cf459cfc8f3bc7b1d6dff6e7d0c40a0"
         data-selector="#contact-form"
         data-tags=""
-        data-debug="false"
       />
     </>
   );
