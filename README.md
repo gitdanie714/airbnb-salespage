@@ -19,7 +19,9 @@ npm run start
 ```
 
 Deploy to any Node.js hosting platform that supports Next.js, or import this
-repository into Vercel.
+repository into Vercel. The Vercel configuration explicitly uses the Next.js
+framework and `.next` build output, so it overrides an incorrect `public`
+Output Directory setting.
 
 Set `NEXT_PUBLIC_HOST_EMAIL` in the deployment environment to the host's
 booking email address. The booking form validates the request and opens the
